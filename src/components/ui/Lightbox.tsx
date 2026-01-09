@@ -11,7 +11,14 @@ interface LightboxProps {
   onPrev: () => void;
 }
 
-export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev }: LightboxProps) {
+export function Lightbox({
+  images,
+  isOpen,
+  onClose,
+  currentIndex,
+  onNext,
+  onPrev,
+}: LightboxProps) {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
@@ -33,7 +40,8 @@ export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev
           className="fixed inset-0 z-[100] bg-nordic-bg backdrop-blur-md flex items-center justify-center cursor-zoom-out"
         >
           {/* Close Button */}
-          <button 
+          <button
+            name="close-lightbox"
             onClick={(e) => {
               e.stopPropagation();
               onClose();
@@ -44,7 +52,8 @@ export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev
           </button>
 
           {/* Navigation - Prev */}
-          <button 
+          <button
+            name="prev-image"
             onClick={(e) => {
               e.stopPropagation();
               onPrev();
@@ -53,9 +62,10 @@ export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev
           >
             <ChevronLeft className="w-8 h-8 text-nordic-text" />
           </button>
-          
+
           {/* Navigation - Next */}
-          <button 
+          <button
+            name="next-image"
             onClick={(e) => {
               e.stopPropagation();
               onNext();
@@ -75,7 +85,7 @@ export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev
             src={images[currentIndex]}
             alt="Product Detail"
             className="max-h-[90vh] max-w-[90vw] object-contain shadow-xl select-none mix-blend-multiply"
-            onClick={(e) => {
+            onClick={() => {
               // Clicking the image itself should also close the lightbox as per requirements
             }}
           />
@@ -89,3 +99,4 @@ export function Lightbox({ images, isOpen, onClose, currentIndex, onNext, onPrev
     </AnimatePresence>
   );
 }
+

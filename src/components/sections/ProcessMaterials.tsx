@@ -11,22 +11,22 @@ const materials = [
   { 
     name: "Birch", 
     desc: "Smooth, fine-grained hardwood with high strength and light color. Takes stains evenly and resists warping.", 
-    img: "https://www.dropbox.com/scl/fi/zmwrxerjyu1c4xvd3uojn/urMASv4Nj386QICR4n6YRkBQsns.avif?rlkey=g69bra8ze5ttdcsyq8h5fdesj&st=je0tzus7&raw=1" 
+    img: "https://69sfgmk1pv2omedb.public.blob.vercel-storage.com/new-templates/furniture/urMASv4Nj386QICR4n6YRkBQsns.avif" 
   },
   { 
     name: "Pine", 
     desc: "Lightweight and easy to work with, pine has a warm tone and natural charm. Its soft texture allows for smooth cutting.", 
-    img: "https://www.dropbox.com/scl/fi/o9jo27iuhowol1ck7d4fy/Hdr7tLeuFQUJjtKvRpBTVIgpck.avif?rlkey=z29wmhn7uyu2jamzx6dvnbaqw&st=xb37vvsk&raw=1" 
+    img: "https://69sfgmk1pv2omedb.public.blob.vercel-storage.com/new-templates/furniture/Hdr7tLeuFQUJjtKvRpBTVIgpck.avif" 
   },
   { 
     name: "Oak", 
     desc: "Very hard and dense with a pronounced grain. Naturally resistant to moisture and wear.", 
-    img: "https://www.dropbox.com/scl/fi/hfclqgc0g2enk9zuukbsa/EpeTYbrKQEzYVCwMOw2eUXGA8.avif?rlkey=efy7ezsxxtirzpbats3rc0c96&st=zhv7pngq&raw=1" 
+    img: "https://69sfgmk1pv2omedb.public.blob.vercel-storage.com/new-templates/furniture/EpeTYbrKQEzYVCwMOw2eUXGA8.avif" 
   },
   { 
     name: "Ash", 
     desc: "Tough and elastic with straight grain and good shock resistance. Bends well and finishes smoothly.", 
-    img: "https://www.dropbox.com/scl/fi/gu4ymedg9cjijr5wssdbw/QgGrMUPsC5MGirXq6nSiTKUdYo.avif?rlkey=mdw7zbx4xo2biy32zf240du5x&st=y1hpreke&raw=1" 
+    img: "https://69sfgmk1pv2omedb.public.blob.vercel-storage.com/new-templates/furniture/QgGrMUPsC5MGirXq6nSiTKUdYo.avif" 
   },
 ];
 

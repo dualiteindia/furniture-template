@@ -34,7 +34,7 @@ export function Hero() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1.2, ease: [0.25, 0.1, 0.25, 1.0], delay: 0.4 }}
-              src="https://www.dropbox.com/scl/fi/e56ovap08nqs4hp2jbo4v/h4OvM37bGzomhV049Kn7WT775Gs.avif?rlkey=9smg3gq8nlqf7oq13ebiu79xb&st=0kef0im5&raw=1" 
+              src="https://69sfgmk1pv2omedb.public.blob.vercel-storage.com/new-templates/furniture/h4OvM37bGzomhV049Kn7WT775Gs.avif" 
               alt="Signature Chair"
               className="w-full h-auto object-contain"
             />

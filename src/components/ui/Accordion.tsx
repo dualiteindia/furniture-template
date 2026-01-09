@@ -8,20 +8,29 @@ interface AccordionItemProps {
   defaultOpen?: boolean;
 }
 
-export function AccordionItem({ title, children, defaultOpen = false }: AccordionItemProps) {
+export function AccordionItem({
+  title,
+  children,
+  defaultOpen = false,
+}: AccordionItemProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
   return (
     <div className="border-b border-black/10">
       <button
         onClick={() => setIsOpen(!isOpen)}
+        name="accordion-item"
         className="w-full py-4 flex justify-between items-center text-left group"
       >
         <span className="text-xs uppercase tracking-widest text-nordic-text/80 group-hover:text-black transition-colors">
           {title}
         </span>
         <span className="text-nordic-muted group-hover:text-black transition-colors">
-          {isOpen ? <Minus className="w-3 h-3" /> : <Plus className="w-3 h-3" />}
+          {isOpen ? (
+            <Minus className="w-3 h-3" />
+          ) : (
+            <Plus className="w-3 h-3" />
+          )}
         </span>
       </button>
       <AnimatePresence>
@@ -42,3 +51,4 @@ export function AccordionItem({ title, children, defaultOpen = false }: Accordio
     </div>
   );
 }
+
